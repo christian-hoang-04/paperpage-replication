@@ -26,7 +26,8 @@ conda activate papermage
 #### Step 3: Install Required Dependencies
 
 ```bash
-pip install -r requirements.txt
+pip install custom-layoutparser==0.2.0
+pip install -r requirements.txt --no-deps
 ```
 
 #### Step 4: Run the Playground Script
@@ -34,3 +35,5 @@ pip install -r requirements.txt
 ```bash
 python playground.py
 ```
+
+Check the result as json file in filename.json. 

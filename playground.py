@@ -16,7 +16,7 @@ torch.load = patched_torch_load
 from papermage.recipes import CoreRecipe
 
 recipe = CoreRecipe()
-doc = recipe.run(r"D:\Github\AI-Conferences-Journals-Papers\papermage\2301.10140v2.pdf")
+doc = recipe.run("2301.10140v2.pdf")
 
 # Understanding the Document class 
 print(doc.symbols)
